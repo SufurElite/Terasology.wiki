@@ -117,6 +117,7 @@ _[A link to the Cooking Module](https://github.com/Terasology/Cooking)_
 
 ###  Join a multiplayer game
 _You will need a working internet connection for this test_  
+
 ***Pre-Use***  
 1. Click on 'Join Game'  
 2. Click on the server, Official Event Host, at the address testserver.terasology.net, in the list, since there might be errors unprecedented if users do use different server.   
