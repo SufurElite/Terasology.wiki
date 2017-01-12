@@ -6,8 +6,10 @@ Some features of the Engine might not be functioning for a variety of reasons.
 
 ___
 
-##Setup Test  
+##Setup  
 1. Simply have the game downloaded.  
+
+___  
 
 ###  Launch the game
 
@@ -16,9 +18,11 @@ ___
 
 ***Post-Use***  
 1. The game should launch into its menu.  
-
+___   
+ 
 ## Module Testing:
-_You will need a working internet connection for these tests_
+_You will need a working internet connection for these tests_  
+
 ###  Select Sample Module
 _[A link to the Sample Module](https://github.com/Terasology/Sample)_ 
   
@@ -96,7 +100,7 @@ _[A link to the Cooking Module](https://github.com/Terasology/Cooking)_
 
 ***Post-Use***  
 1. The difference in the two different previews should be very noticable within the preview.  
-
+***  
 
 ###  Change player name
 
@@ -109,19 +113,19 @@ _[A link to the Cooking Module](https://github.com/Terasology/Cooking)_
 1. Create a new world  
 2. Upon entering the world, open up the console and type say followed by some text, and then hit enter.  
 3. If the game returns the name you've set plus the text you typed, it's worked properly.  
-
+***  
 
 ###  Join a multiplayer game
-
+_You will need a working internet connection for this test_  
 ***Pre-Use***  
 1. Click on 'Join Game'  
-2. Click on a server in the list  
+2. Click on the server, Official Event Host, at the address testserver.terasology.net, in the list, since there might be errors unprecedented if users do use different server.   
 3. Try to join the server  
 
 ***Post-Use***  
 1. It downloads any necessary dependencies for the server, you don't have.  
 2. It properly loads you into the world.  
-
+***  
 
 ###  Leaving a multiplayer server (without closing the game)
 
@@ -131,7 +135,7 @@ _[A link to the Cooking Module](https://github.com/Terasology/Cooking)_
 
 ***Post-Use***  
 1. It should bring you to the main menu.  
-
+***  
 
 ###  Change language from 'English' to 'Spanish'
 
@@ -143,6 +147,7 @@ _[A link to the Cooking Module](https://github.com/Terasology/Cooking)_
 
 ***Post-Use***  
 1. See if the menu is now entirely in Spanish.  
+***  
 
 ###  See if Credits work
 
@@ -151,7 +156,7 @@ _[A link to the Cooking Module](https://github.com/Terasology/Cooking)_
 
 ***Post-Use***  
 1. See if the credits scroll through  
-
+***  
 
 ###  Delete World
 
@@ -161,7 +166,11 @@ _[A link to the Cooking Module](https://github.com/Terasology/Cooking)_
 
 ***Post-Use***  
 1. The world should no longer be in the list.  
-
+2. The world should also be deleted from your hard drive.  
+3. When you open up singleplayer, the save game path should be shown at the bottom of the page. 
+4. Follow the save game path, and see if a folder by the name of the previously existing world you had deleted.
+5. If it isn't there. It was deleted correctly.   
+***  
 
 ###  Change mouse sensitivity 
 
@@ -172,7 +181,7 @@ _[A link to the Cooking Module](https://github.com/Terasology/Cooking)_
 
 ***Post-Use***  
 1. See if the mouse sensitivity is noticeably different.  
-
+***  
 
 ###  Key bind
 
@@ -183,7 +192,7 @@ _[A link to the Cooking Module](https://github.com/Terasology/Cooking)_
 
 ***Post-Use***  
 1. Return to game, and press the key that you bound to see if the effect is in action.  
-
+***  
 
 ###  Set audio settings
 
@@ -194,7 +203,7 @@ _[A link to the Cooking Module](https://github.com/Terasology/Cooking)_
 
 ***Post-Use***  
 1. See if the audio changes have been put into use.   
-
+***  
 
 ###  Set video settings
 
@@ -205,7 +214,7 @@ _[A link to the Cooking Module](https://github.com/Terasology/Cooking)_
 
 ***Post-Use***  
 1. See if the video changes have been put into effect.  
-
+***  
 
 ###  Exit Terasology
 
@@ -214,7 +223,7 @@ _[A link to the Cooking Module](https://github.com/Terasology/Cooking)_
 
 ***Post-Use***  
 1. The game should close. 
-
+***  
 
 ###  Restart the game 
 
@@ -224,3 +233,4 @@ _[A link to the Cooking Module](https://github.com/Terasology/Cooking)_
 
 ***Post-Use***  
 1. The changes you made in the Settings (audio, visual, or input) prior to the exit, should've remained.  
+***  
